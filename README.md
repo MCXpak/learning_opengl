@@ -1,4 +1,7 @@
 # learning_opengl
 Showcase 1 - Specular lighting demonstration on backpack
-https://github.com/user-attachments/assets/cb9aa399-b662-40c6-9453-242f44669630
+
+https://github.com/user-attachments/assets/92ff4dff-4809-477b-b781-841c04155e80
+
+
 
