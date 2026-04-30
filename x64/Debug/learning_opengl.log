@@ -1,0 +1,6 @@
+﻿  glad.c
+  learning_opengl.cpp
+C:\Users\moura\OneDrive\Documents\Programming\learning_opengl\learning_opengl\learning_opengl\learning_opengl.cpp(429,26): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\moura\OneDrive\Documents\Programming\learning_opengl\learning_opengl\learning_opengl\learning_opengl.cpp(449,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\moura\OneDrive\Documents\Programming\learning_opengl\learning_opengl\learning_opengl\learning_opengl.cpp(214,18): warning C4101: 'EBO': unreferenced local variable
+  learning_opengl.vcxproj -> C:\Users\moura\OneDrive\Documents\Programming\learning_opengl\learning_opengl\x64\Debug\learning_opengl.exe
